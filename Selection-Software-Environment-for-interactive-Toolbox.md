@@ -17,7 +17,8 @@ Suggestions:
 - [Dygraphs](http://dygraphs.com/index.html): Using javascript only
 - Plot.ly: Python necessary?
 - [D3](https://d3js.org/): Also pure javascript
-- [D3](https://d3js.org/): Also pure javascript
+- [Idyll](https://idyll-lang.org/): Also pure javascript
+- [Netlist export plus circuitikz](https://ctan.org/pkg/circuitikz?lang=de)
 
 
 |   |   |   |   |   |
