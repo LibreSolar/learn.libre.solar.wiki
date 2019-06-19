@@ -19,6 +19,7 @@ Suggestions:
 - [Idyll](https://idyll-lang.org/): Also pure javascript
 - Netlist export plus [circuitikz](https://ctan.org/pkg/circuitikz?lang=de)
 - [Jupyter Notebook](https://jupyter.org/index.html)
+- [H5P](https://h5p.org/)
 
 -------------------
 
