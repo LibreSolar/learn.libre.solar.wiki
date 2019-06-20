@@ -16,6 +16,7 @@ Suggestions:
 - [Dygraphs](http://dygraphs.com/index.html): Using javascript only
 - [Plot.ly](https://plot.ly/): Python necessary?
 - [D3](https://d3js.org/): Also pure javascript
+- [Vuepress](https://vuepress.vuejs.org/)
 - [Idyll](https://idyll-lang.org/)
   - JavaScript
   - Complete documentation system, not just graph tools
@@ -30,6 +31,7 @@ Suggestions:
 | dygraphs  |   |   |   |
 | plotly |   |   |   |
 | D3  |   |   |   |
+| Vuepress    |    |   |   |
 | Idyll  |   | maybe not suitable |   |
 | Circuitikz  |   |   |   |
 | Jupyter  |   |   |   |
